@@ -12,3 +12,9 @@ I started by just creating the game in the python and previewing it in the termi
 Terminal is just text and symbols, I coloured the text so it was nice to read and looked nice. The colours I used were cyan, yellow, green, red, and the default white for the user's input.
 
 <img alt="Homescreen" src="terminal.png"/>
+
+## Art
+I drew some art and designs to go on the website. Then I removed thr backgrounds and added them into the files and displayed them. The zero is behing a square which blends into the background which you can click on and find the zero.
+
+<img alt="Safe" src="safe.png"/>
+<img alt="Zero button" src="zero.png"/>
