@@ -1,5 +1,5 @@
 # [Dial0](https://bumblebee1010.github.io/Dial0/)
-Python terminal game, where you pick difficulties, solve the riddles, and input the code to win. Each level reqiures a 3 digit code to complete. For each level, there are three clues/riddles, and one hint.
+Python terminal game, where you pick difficulties, solve the riddles, and input the code to win. Each level requires a 3 digit code to complete. For each level, there are three clues/riddles, and one hint. To try the project just click on the above link. Or you can open the files in a editor like vscode and preview it there.
 
 ![alt text](image.png)
 
