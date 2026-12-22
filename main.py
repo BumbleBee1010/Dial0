@@ -63,7 +63,7 @@ while True:
         elif action == "2":
             guess = input(f"{B}Enter 3-digit code: {RST}")
             if guess == code:
-                print(f"{G}CLICK! The safe opens. You win!{RST}")
+                print(f"{G}CLICK! The safe opens. You win! Have you found 0 yet?{RST}")
                 break
             else:
                 tries -= 1

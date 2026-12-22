@@ -1,0 +1,97 @@
+body {
+    background-color: #121212;
+    color: #00ffff;
+    font-family: 'Courier New', monospace;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+    margin: 0;
+}
+
+.game-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    width: 100%;
+    max-width: 1300px;
+    margin-top: 1rem;
+}
+
+.secret-slot {
+    position: relative;
+    width: 120px;
+    height: 120px;
+    flex-shrink: 0;
+}
+
+.secret-slot img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    cursor: pointer;
+    image-rendering: pixelated;
+}
+
+#cover-img {
+    z-index: 2;
+}
+
+#zero-img {
+    z-index: 1;
+}
+
+.terminal-box {
+    flex-grow: 1;
+    max-width: 700px;
+}
+
+py-terminal {
+    width: 100%;
+}
+
+.safe-slot {
+    width: 260px;
+    flex-shrink: 0;
+}
+
+.safe-slot img {
+    width: 100%;
+    height: auto;
+    image-rendering: pixelated;
+}
+
+#secret-ending {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: #000000;
+    background-image: url('./black.png');
+    background-size: cover;
+    color: #00ffff;
+    z-index: 9999;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2rem;
+}
+
+#secret-ending h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+#secret-ending button {
+    margin-top: 2rem;
+    padding: 0.75rem 1.5rem;
+    background: #222;
+    color: #4cc9f0;
+    border: 1px solid #00ffff;
+    cursor: pointer;
+    font-family: inherit;
+}
