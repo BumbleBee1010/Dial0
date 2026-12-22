@@ -1,16 +1,19 @@
-R = "\033[91m"
-G = "\033[92m"
-Y = "\033[93m"
-B = "\033[96m"
-RST = "\033[0m"
-
 import time
+from pyscript import window
+
 
 def slow_print(text, delay=0.03):
     for char in text:
         print(char, end="", flush=True)
         time.sleep(delay)
-    print()  
+    print()
+
+
+R = "\033[91m"
+G = "\033[92m"
+Y = "\033[93m"
+B = "\033[96m"
+RST = "\033[0m"
 
 while True:
     slow_print(f"\n{B}--- DIAL0 ---{RST}")
@@ -67,7 +70,13 @@ while True:
 
         elif action == "2":
             guess = input(f"{B}Enter 3-digit code: {RST}")
-            if guess == code:
+
+            if guess == "0":
+                slow_print(f"{G}WAIT... YOU DIALED 0.{RST}", 0.05)
+                time.sleep(0.5)
+                window.triggerSecretEnding()
+                break
+            elif guess == code:
                 slow_print(f"{G}CLICK! The safe opens. You win! Have you found 0 yet?{RST}")
                 break
             else:
