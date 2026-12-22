@@ -4,12 +4,18 @@ Y = "\033[93m"
 B = "\033[96m"
 RST = "\033[0m"
 
-# Outer loop to allow restarting the game
-while True:
-    print(f"\n{B}--- DIAL0 ---{RST}")
-    print(f"{B}You are locked in a dark study with a 3-digit safe.{RST}")
+import time
 
-    # Difficulty Selection
+def slow_print(text, delay=0.03):
+    for char in text:
+        print(char, end="", flush=True)
+        time.sleep(delay)
+    print()  
+
+while True:
+    slow_print(f"\n{B}--- DIAL0 ---{RST}")
+    slow_print(f"{B}You are locked in a dark study with a 3-digit safe.{RST}")
+
     while True:
         diff = input(f"\n{B}Select difficulty - 1. Easy  |  2. Medium  |  3. Hard: {RST}")
         if diff == "1":
@@ -45,9 +51,8 @@ while True:
         else:
             print(f"{R}Invalid choice. Please type 1, 2, or 3.{RST}")
 
-    # Main Game Loop
     while tries > 0:
-        print(f"\n{B}Tries left: {tries}{RST}")
+        slow_print(f"\n{B}Tries left: {tries}{RST}")
         action = input(f"{B}1. Look around  |  2. Enter code  |  3. Hint: {RST}")
 
         if action == "1":
@@ -63,20 +68,19 @@ while True:
         elif action == "2":
             guess = input(f"{B}Enter 3-digit code: {RST}")
             if guess == code:
-                print(f"{G}CLICK! The safe opens. You win! Have you found 0 yet?{RST}")
+                slow_print(f"{G}CLICK! The safe opens. You win! Have you found 0 yet?{RST}")
                 break
             else:
                 tries -= 1
-                print(f"{R}BUZZ! Wrong code.{RST}")
+                slow_print(f"{R}BUZZ! Wrong code.{RST}")
 
         elif action == "3":
             print(f"{Y}{hint}{RST}")
 
     if tries == 0:
-        print(f"{R}ALARM! Safe locked. Game over.{RST}")
+        slow_print(f"{R}ALARM! Safe locked. Game over.{RST}")
 
-    # Play Again Prompt
     again = input(f"\n{B}Play again? 1. Yes  |  2. No: {RST}")
     if again != "1":
-        print(f"{B}Thanks for playing!{RST}")
+        slow_print(f"{B}Thanks for playing!{RST}")
         break
