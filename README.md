@@ -1,5 +1,6 @@
-# Dial0
+# [Dial0](https://bumblebee1010.github.io/Dial0/)
 Python terminal game, where you pick difficulties, solve the riddles, and input the code to win. Each level reqiures a 3 digit code to complete. For each level, there are three clues/riddles, and one hint.
+
 
 <img alt="Homescreen" src="home.png"/>
 
