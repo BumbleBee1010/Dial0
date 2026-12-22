@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DIAL0 - Safe Cracker</title>
+    <script src="./mini-coi.js"></script>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+    <style>
+        body {
+            background-color: #121212;
+            color: #ffffff;
+            font-family: sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem;
+        }
+        py-terminal {
+            width: 100%;
+            max-width: 800px;
+            min-height: 400px;
+        }
+    </style>
+</head>
+<body>
+    <h2>DIAL0</h2>
+    <p>Click inside the terminal below to type your choices and press Enter. Have fun playing!</p>
+    <script type="py" src="./main.py" terminal worker></script>
+</body>
+</html>
