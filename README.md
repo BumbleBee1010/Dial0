@@ -4,7 +4,7 @@ Python terminal game, where you pick difficulties, solve the riddles, and input 
 ![alt text](image.png)
 
 ## Code
-I started by just creating the game in the python and previewing it in the terminal. Then I added the html script to use pyscript to run it as a website. The mini-cos.js is to make sure the terminal runs smoothly in the users browser. You may be thinking Git pages cannot run pyhton and you would be right, however pyscript allows the code to run on the user's side (locally) through the script. The [Javascript file](mini-coi.js) is under a MIT licence.
+I started by just creating the game in the python and previewing it in the terminal. Then I added the html script to use pyscript to run it as a website. The mini-cos.js is to make sure the terminal runs smoothly in the users browser. You may be thinking Git pages cannot run pyhton and you would be right, however pyscript allows the code to run on the user's side (locally) through the script. The [Javascript file](mini-coi.js) is under a MIT licence. I used AI as a reviewer for my code and to help come up with some hint ideas (which weren't too good though :])
 
 ![Code files](code.png)
 
